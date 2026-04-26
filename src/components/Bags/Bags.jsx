@@ -9,5 +9,5 @@ export function Bags ({status, label, price, image, alt}){
         <p>{label}</p>
         <h4>{price}</h4>
     </article>
-    )
+    );
 }
