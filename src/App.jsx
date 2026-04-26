@@ -1,22 +1,63 @@
 import './App.css'
-
-function toCollection () {
-  console.log("to the collection")
-}
-function shopBags () {
-  console.log("shop all bags")
-}
-
+import Button from "./components/Button/button.jsx";
+import bag1 from './assets/bag_1.png'
+import bag2 from './assets/bag_2.png'
+import bag3 from './assets/bag_3.png'
+import bag4 from './assets/bag_4.png'
+import {Bags} from "./components/Bags/Bags.jsx";
 
 function App() {
   return (
       <>
       <h1>Handbags & Purses</h1>
-      <nav>
-        <button type="button" onClick={toCollection}> to the collection </button>
-        <button type="button" onClick={shopBags}> shop all bags </button>
-        <button type="button" disabled> pre-orders </button>
-      </nav>
+          <nav>
+              <Button
+                  type="button"
+                  label="to the collection"
+                  disabled={false}
+              ></Button>
+              <Button
+                  type="button"
+                  label="shop all bags"
+                  disabled={false}
+              ></Button>
+              <Button
+                  type="button"
+                  label="pre-order"
+                  disabled={true}
+              ></Button>
+          </nav>
+<main>
+    <Bags
+    status="Best seller"
+    label="The handy bag"
+    price="€ 400,-"
+    image={bag1}
+    alt="tas 1"
+    ></Bags>
+    <Bags
+        status="Best seller"
+        label="The stylish bag"
+        price="€ 250,-"
+        image={bag2}
+        alt="tas 2"
+    ></Bags>
+    <Bags
+        status="New collection"
+        label="The simple bag"
+        price="€ 300,-"
+        image={bag3}
+        alt="tas 3"
+    ></Bags>
+    <Bags
+        status="New collection"
+        label="The trendy bag"
+        price="€ 150,-"
+        image={bag4}
+        alt="tas 4"
+    ></Bags>
+    
+</main>
       </>
   )
 }
